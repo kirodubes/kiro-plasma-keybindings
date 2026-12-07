@@ -30,7 +30,7 @@ working. Installed system-wide; active after `kbuildsycoca6` or next login (regi
 | `Ctrl+Alt+M` | Mintstick (ISO writer) | `mintstick -m iso` |
 | `Ctrl+Alt+I` | Kiro ISO Builder | `kiro-iso-builder` |
 | `Ctrl+Alt+Shift+F1`, `Meta+Ctrl+Shift+F1` | Update system | `update-system` |
-| `Ctrl+Alt+R` | Lock screen | `archlinux-betterlockscreen` |
+| `Ctrl+Alt+R` | archlinux-betterlockscreen (lock-screen wallpaper) | `archlinux-betterlockscreen` |
 | `Meta+X`, `Ctrl+Alt+K` | Logout | `archlinux-logout` |
 | `Ctrl+Alt+L` | Logout settings | `archlinux-logout --settings` |
 | `Meta+Shift+X` | Logout | `archlinux-logout` |
@@ -38,6 +38,8 @@ working. Installed system-wide; active after `kbuildsycoca6` or next login (regi
 | `Meta+Alt+N` | Variety: next wallpaper | `variety -n` |
 | `Meta+Alt+P` | Variety: previous wallpaper | `variety -p` |
 | `Meta+Alt+F` | Variety: favorite wallpaper | `variety -f` |
+| `Alt+N` | Variety: next wallpaper | `variety -n` |
+| `Alt+P` | Variety: previous wallpaper | `variety -p` |
 
 ## Handled by Plasma natively (not shipped)
 
@@ -50,7 +52,7 @@ Already covered by Plasma's own defaults, so Kiro doesn't duplicate them:
 - **Compositor** — KWin
 
 Variety wallpaper *switching* (next/previous/favorite) **is** now shipped above
-(`Meta+Alt+N/P/F`); the static desktop wallpaper itself stays KDE-native.
+(`Meta+Alt+N/P/F`, plus `Alt+N/P` as on the other Kiro desktops); the static desktop wallpaper itself stays KDE-native.
 
 ## Shortcuts that override Plasma built-ins
 

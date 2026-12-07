@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro: Variety next wallpaper (alt)
+Comment=Kiro keybinding: Alt+N
+Exec=variety -n
+Icon=variety
+NoDisplay=true
+X-KDE-Shortcuts=Alt+N

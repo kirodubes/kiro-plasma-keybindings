@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro: Variety previous wallpaper (alt)
+Comment=Kiro keybinding: Alt+P
+Exec=variety -p
+Icon=variety
+NoDisplay=true
+X-KDE-Shortcuts=Alt+P

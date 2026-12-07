@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026.12.07
+
+### Alt+N / Alt+P: next / previous wallpaper
+
+**What Changed.** Plasma now has the same plain Alt+N / Alt+P Variety keys as Budgie and the Kiro tiling window
+managers (Erik: "variety needs to work on any desktop"), next to the existing Meta+Alt+N/P/F. Alt+F and Alt+T stay
+free: they open the File and Tools menus in apps.
+
+**Technical Details.** Two more hidden launchers, `kiro-kb-variety-next-alt.desktop` (`X-KDE-Shortcuts=Alt+N`) and
+`kiro-kb-variety-previous-alt.desktop` (`Alt+P`), the same add-only mechanism as the other keys; no Plasma default
+uses Alt+N or Alt+P.
+
+**Key sheet fixes (first Plasma key test, picard).** `ctrl + alt + r` read "Lock Screen", but it opens the
+archlinux-betterlockscreen wallpaper picker: it now reads "archlinux-betterlockscreen (lock screen)" as on the other
+Kiro desktops. Plasma's own lock key, `super + l`, is now on the sheet. Tested: Alt+N, Super+L and Ctrl+Alt+R pass for
+an old and a new user (run 0730).
+
+**Files Modified.** `usr/share/applications/kiro-kb-variety-next-alt.desktop` (new),
+`usr/share/applications/kiro-kb-variety-previous-alt.desktop` (new), `etc/skel/.config/keybindings.txt`, `SHORTCUTS.md`
+
 ## 2026.10.22
 
 ### Meta+Shift+X opens archlinux-logout
