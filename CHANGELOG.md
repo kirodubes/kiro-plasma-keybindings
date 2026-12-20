@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.20
+
+### What Changed
+- **Meta+Ctrl+Shift+G opens Gaming Tweak Tool**, the same key as on every other Kiro desktop: new add-only `kiro-kb-gaming-tweak-tool.desktop` with `X-KDE-Shortcuts`, plus SHORTCUTS.md and the cheatsheet.
+
+### Files Modified
+- `usr/share/applications/kiro-kb-gaming-tweak-tool.desktop` (new), `SHORTCUTS.md`, `etc/skel/.config/keybindings.txt`
+
 ## 2026.12.07
 
 ### Alt+N / Alt+P: next / previous wallpaper

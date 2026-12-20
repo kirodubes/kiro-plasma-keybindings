@@ -25,6 +25,7 @@ working. Installed system-wide; active after `kbuildsycoca6` or next login (regi
 | `Ctrl+Alt+A`, `Ctrl+Alt+Q` | Alacritty Tweak Tool | `alacritty-tweak-tool` |
 | `Ctrl+Alt+S` | Fish Tweak Tool | `fish-tweak-tool` |
 | `Ctrl+Alt+Z`, `Ctrl+Alt+W` | Fastfetch Tweak Tool | `fastfetch-tweak-tool` |
+| `Meta+Ctrl+Shift+G` | Gaming Tweak Tool | `gaming-tweak-tool` |
 | `Ctrl+Alt+P` | Pamac | `pamac-manager` |
 | `Ctrl+Alt+U` | Pavucontrol | `pavucontrol` |
 | `Ctrl+Alt+M` | Mintstick (ISO writer) | `mintstick -m iso` |

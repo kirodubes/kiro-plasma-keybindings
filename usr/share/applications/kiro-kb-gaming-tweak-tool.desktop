@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro: Gaming Tweak Tool
+Comment=Kiro keybinding: Meta+Ctrl+Shift+G
+Exec=gaming-tweak-tool
+Icon=applications-games
+NoDisplay=true
+X-KDE-Shortcuts=Meta+Ctrl+Shift+G
