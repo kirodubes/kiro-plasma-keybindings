@@ -35,6 +35,7 @@
   super + alt + f         Variety favorite wallpaper
   alt + n                 Variety next wallpaper
   alt + p                 Variety previous wallpaper
+  super + ctrl + space    Variety wallpaper selector
 
 ── 8. System & Session ───────────────────────────────────────────────────────
   ctrl + alt + shift + F1 Update System

@@ -41,6 +41,7 @@ working. Installed system-wide; active after `kbuildsycoca6` or next login (regi
 | `Meta+Alt+F` | Variety: favorite wallpaper | `variety -f` |
 | `Alt+N` | Variety: next wallpaper | `variety -n` |
 | `Alt+P` | Variety: previous wallpaper | `variety -p` |
+| `Meta+Ctrl+Space` | Variety: wallpaper selector | `variety --selector` |
 
 ## Handled by Plasma natively (not shipped)
 

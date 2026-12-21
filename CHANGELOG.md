@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.12.21
+
+### What Changed
+- **Meta+Ctrl+Space opens the Variety wallpaper selector**, the same key as on ohmychadwm, every other X11 TWM and
+  XFCE: new add-only `kiro-kb-variety-selector.desktop` with `X-KDE-Shortcuts`, plus SHORTCUTS.md and the cheatsheet.
+
+### Technical Details
+- Plasma's own sources (kwin, plasma-workspace, plasma-desktop, cloned 2026-12-21) define no Meta+Ctrl+Space
+  default; the same search finds their other Meta+Ctrl defaults (T, X, A, arrows, Escape), so it would have caught it.
+  Not yet pressed on a Plasma box.
+
+### Files Modified
+- `usr/share/applications/kiro-kb-variety-selector.desktop` (new), `etc/skel/.config/keybindings.txt`, `SHORTCUTS.md`
+
 ## 2026.12.20
 
 ### What Changed

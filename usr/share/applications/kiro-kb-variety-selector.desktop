@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro: Variety wallpaper selector
+Comment=Kiro keybinding: Meta+Ctrl+Space
+Exec=variety --selector
+Icon=variety
+NoDisplay=true
+X-KDE-Shortcuts=Meta+Ctrl+Space
