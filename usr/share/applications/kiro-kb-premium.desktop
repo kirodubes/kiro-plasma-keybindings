@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro: KiroTux
+Comment=Kiro keybinding: Ctrl+Alt+H
+Exec=kiro-plasma-premium-key
+Icon=preferences-desktop-theme-global
+NoDisplay=true
+X-KDE-Shortcuts=Ctrl+Alt+H

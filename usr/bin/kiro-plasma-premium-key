@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+#####################################################################
+# Author    : Erik Dubois
+# Website   : https://kiroproject.be
+#####################################################################
+#   DO NOT JUST RUN THIS. EXAMINE AND JUDGE. RUN AT YOUR OWN RISK.
+#
+# Purpose:
+#   Ctrl+Alt+H in Plasma: open KiroTux Plasma Premium when it is installed,
+#   otherwise the KiroTux page on the Kiro website.
+# Why:
+#   The same key as on XFCE and Cinnamon (Erik, 2026-12-24). Those open an
+#   offline page about their app; the Plasma app does not exist yet, so
+#   there are no pictures to show. No premium code in this repo.
+#####################################################################
+
+set -euo pipefail
+
+PAGE=https://kiroproject.be/kirotux.html
+
+if command -v kirotux-plasma-premium >/dev/null 2>&1; then
+    exec kirotux-plasma-premium
+fi
+
+xdg-open "${PAGE}" >/dev/null 2>&1 && exit 0
+notify-send --app-name="Kiro" --icon=dialog-warning --expire-time=60000 "No web browser found" \
+    "Install a web browser to see ${PAGE}" || true

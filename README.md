@@ -46,6 +46,7 @@ X-KDE-Shortcuts=Meta+Return,Ctrl+Alt+Return
 | `Ctrl+Alt+A`, `Ctrl+Alt+Q` | alacritty-tweak-tool |
 | `Ctrl+Alt+S` | fish-tweak-tool |
 | `Ctrl+Alt+Z`, `Ctrl+Alt+W` | fastfetch-tweak-tool |
+| `Ctrl+Alt+H` | KiroTux Plasma Premium, or the KiroTux page when it is not installed |
 | `Ctrl+Alt+P` | Pamac |
 | `Ctrl+Alt+U` | Pavucontrol |
 | `Ctrl+Alt+M` | Mintstick (ISO writer) |

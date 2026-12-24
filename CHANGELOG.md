@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.24
+
+### What Changed
+- **Ctrl+Alt+H opens KiroTux**, the same key as on XFCE and Cinnamon: KiroTux Plasma Premium when it is installed, otherwise the KiroTux page on the
+  website. The app does not exist yet, so for now it is always the page.
+
+### Technical Details
+- `usr/bin/kiro-plasma-premium-key` + add-only `kiro-kb-premium.desktop`. XFCE and Cinnamon open an offline page with pictures of their app; Plasma gets one
+  when its app exists.
+- Pressed on Plasma 6.8.4 (Wayland) in a VM: Firefox starts with the page; with a stand-in command named `kirotux-plasma-premium` the key runs that.
+
+### Files Modified
+- `usr/bin/kiro-plasma-premium-key` (new), `usr/share/applications/kiro-kb-premium.desktop` (new), `SHORTCUTS.md`, `README.md`,
+  `etc/skel/.config/keybindings.txt`
+
 ## 2026.12.21
 
 ### What Changed

@@ -23,6 +23,7 @@
   ctrl + alt + s          Fish Tweak Tool
   super + ctrl + shift + g  Gaming Tweak Tool
   ctrl + alt + z          Fastfetch Tweak Tool
+  ctrl + alt + h          KiroTux
   ctrl + alt + i          ISO Builder
   ctrl + alt + m          Mintstick (ISO)
 

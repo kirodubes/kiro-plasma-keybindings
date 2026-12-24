@@ -26,6 +26,7 @@ working. Installed system-wide; active after `kbuildsycoca6` or next login (regi
 | `Ctrl+Alt+S` | Fish Tweak Tool | `fish-tweak-tool` |
 | `Ctrl+Alt+Z`, `Ctrl+Alt+W` | Fastfetch Tweak Tool | `fastfetch-tweak-tool` |
 | `Meta+Ctrl+Shift+G` | Gaming Tweak Tool | `gaming-tweak-tool` |
+| `Ctrl+Alt+H` | KiroTux Plasma Premium, or the KiroTux page when it is not installed | `kiro-plasma-premium-key` |
 | `Ctrl+Alt+P` | Pamac | `pamac-manager` |
 | `Ctrl+Alt+U` | Pavucontrol | `pavucontrol` |
 | `Ctrl+Alt+M` | Mintstick (ISO writer) | `mintstick -m iso` |
